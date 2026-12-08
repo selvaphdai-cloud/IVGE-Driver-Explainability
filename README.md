@@ -136,8 +136,8 @@ folder of each step is recorded in a pointer file `logs/<name>.txt`, which later
 ## Installation
 
 ```bash
-git clone https://github.com/selvaphdai-cloud/IVGE_Scientific_Reports_GitHub.git
-cd IVGE_Scientific_Reports_GitHub
+git clone https://github.com/selvaphdai-cloud/IVGE-Driver-Explainability.git
+cd IVGE-Driver-Explainability
 python3 -m venv .venv && source .venv/bin/activate      # Python 3.10 or newer (the paper used 3.10)
 pip install -r requirements.txt                          # analysis, verification, figures
 pip install -r requirements-extract.txt                  # only for step 1 (keypoint extraction)

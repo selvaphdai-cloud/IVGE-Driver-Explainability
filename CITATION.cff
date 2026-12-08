@@ -10,7 +10,7 @@ authors:
     given-names: K. I.
   - family-names: Adarsh
     given-names: S.
-repository-code: "https://github.com/selvaphdai-cloud/IVGE_Scientific_Reports_GitHub"
+repository-code: "https://github.com/selvaphdai-cloud/IVGE-Driver-Explainability"
 preferred-citation:
   type: article
   title: "Keypoint-grounded and intervention-verified explainable artificial intelligence for driver monitoring decisions using large language models"
