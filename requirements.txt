@@ -1,0 +1,8 @@
+# Core analysis (classifiers, evidence, probes, verification, conformal sets, summaries, figures).
+# The paper's runs used Python 3.10 and scikit-learn 1.7.2; models are stored as plain arrays (src/ivge/linear.py),
+# so they load across scikit-learn versions.
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.5
+matplotlib>=3.8
+pillow>=10.0

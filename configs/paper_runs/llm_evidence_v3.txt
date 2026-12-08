@@ -1,0 +1,5 @@
+# Evidence files the LLM runs use (v3 groups). One per line: <evidence.jsonl> <models dir> [probe dir]
+results/20261128_130048_evidence_fold0_logreg_v3/evidence.jsonl results/20261128_122653_state_farm_models
+results/20261128_130057_evidence_fold0_mlp_v3/evidence.jsonl results/20261128_125938_state_farm_mlp
+results/20261128_125143_probes_fold0/evidence_v3/probe_evidence.jsonl results/20261128_122653_state_farm_models results/20261128_125143_probes_fold0
+results/20261128_130110_probes_fold0_mlp/evidence_v3/probe_evidence.jsonl results/20261128_125938_state_farm_mlp results/20261128_130110_probes_fold0_mlp

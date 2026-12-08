@@ -1,0 +1,4 @@
+# Step 1 only: MediaPipe keypoint extraction from images (State Farm, Custom Collected Dataset).
+# Versions used for the released State Farm features (see data/README.md for the model hashes).
+mediapipe==1.2.0
+opencv-python

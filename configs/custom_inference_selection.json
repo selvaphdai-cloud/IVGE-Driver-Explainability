@@ -1,0 +1,23 @@
+[
+ {
+  "tag": "a",
+  "set": "mlp_fold4",
+  "key": "3",
+  "llm": "qwen3.6_v4",
+  "title": "Custom dataset frame: the decision rests on image-quality flags."
+ },
+ {
+  "tag": "b",
+  "set": "mlp_fold1",
+  "key": "5",
+  "llm": "qwen3.6_v4",
+  "title": "Custom dataset frame: a correctly narrated claim is contradicted."
+ },
+ {
+  "tag": "c",
+  "set": "mlp_fold1",
+  "key": "20",
+  "llm": "qwen3.6_v4",
+  "title": "Custom dataset probe: the first claim names the edited arm."
+ }
+]
