@@ -1,0 +1,12 @@
+{
+  "_comment": "Edit these paths. Relative paths are relative to the repository root. See README, 'Datasets'.",
+  "state_farm_images": "data/state_farm_distracted_driver_detection",
+  "state_farm_features": "data/features/state_farm",
+  "state_farm_folds": "data/features/state_farm/fold_assignments.csv",
+  "custom_images": "data/custom_collected_dataset",
+  "custom_features": "data/features/custom",
+  "drive_and_act_zips": "data/drive_and_act",
+  "drive_and_act_kinect_color": "data/drive_and_act/kinect_color",
+  "kgnar_benchmark_results": "data/kgnar_benchmark_results",
+  "kgnar_repo_results": "data/KG_NAR_Scientific_Reports_GitHub/results/state_farm"
+}

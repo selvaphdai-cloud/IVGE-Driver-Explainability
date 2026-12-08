@@ -22,7 +22,13 @@ __pycache__/
 !.env.example
 *credentials*.json
 *pat*.json
+# ...but keep the dataset-path configuration, which the scripts need
+!configs/paths.json
 # Keep all dataset and execution-output contents outside the release
-/data/
-/results/
-/logs/
+# (folder contents only, so the README and the empty placeholder files stay: the pipelines write into logs/ and results/)
+/data/*
+!/data/README.md
+/results/*
+!/results/.gitkeep
+/logs/*
+!/logs/.gitkeep

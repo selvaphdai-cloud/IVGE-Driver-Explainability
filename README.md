@@ -49,7 +49,7 @@ keypoints-only LLM.*
 |---|---|---|---|
 | **Drive&Act** (Martin et al., ICCV 2019) | 3D body pose (OpenPose 3D), official 3-second mid-level chunks, 3 participant-disjoint splits | main dataset | [www.driveandact.com](https://www.driveandact.com) (research use only). Needed: `iccv_openpose_3d.zip`, `iccv_activities_3s.zip`; Kinect colour videos only for the illustration frames in Figs 8 and 10 |
 | **State Farm Distracted Driver Detection** | 2D body, face and hand keypoints (MediaPipe) from the training images; 10 classes, 26 drivers, 5 driver-disjoint folds | replication dataset | [Kaggle competition page](https://www.kaggle.com/competitions/state-farm-distracted-driver-detection) (accept the competition rules, download `imgs.zip` and `driver_imgs_list.csv`). No State Farm images or per-image derived data are redistributed |
-| **Custom Collected Dataset** | 2D keypoints (MediaPipe) from dashcam frames recorded by the authors with a different camera | external test of the State Farm models | not public; available from the corresponding author on reasonable request, subject to the consent of the people recorded |
+| **Custom Collected Dataset** | 2D keypoints (MediaPipe) from dashcam frames recorded by the authors with a different camera | external test of the State Farm models | not public; available from the corresponding author on reasonable request, within the terms of the written consent given by the people recorded |
 
 Keypoint extraction uses the official MediaPipe task models: [Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker),
 [Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) and
@@ -87,8 +87,6 @@ and a probe whose right arm was moved by inverse kinematics.*
 
 *Fig. 10. Further Drive&Act test clips: drinking, fastening seat belt, and using the multimedia display.*
 
-<!-- Fig. 13 shows faces from the Custom Collected Dataset. Publish it only after both participants' written consent forms and
-     the institutional (ethics) approval or waiver are on file; otherwise remove this block before pushing. -->
 <p align="center"><img src="docs/figures/fig13_inference_custom_dataset.png" width="900" alt="Inference on the Custom Collected Dataset"></p>
 
 *Fig. 13. Custom Collected Dataset (new camera; State Farm classifier applied unchanged): (a) a safe-driving frame predicted
@@ -206,8 +204,8 @@ python scripts/state_farm/verify_llm_claims.py --evidence results/<ts>_evidence_
 ## Data protection
 
 No dataset images, videos, keypoints or per-image derived data are included. Figures show State Farm inputs as keypoint
-skeletons only. Drive&Act frames are shown for illustration as in the paper. Custom Collected Dataset frames (Fig. 13) may be
-published only with the participants' written consent and institutional approval. See [`LICENSE_NOTICE.md`](LICENSE_NOTICE.md).
+skeletons only. Drive&Act frames are shown for illustration as in the paper. Custom Collected Dataset frames (Fig. 13) are shown
+with the written consent of the people recorded; only the driver is shown (the passenger seat is cropped out). See [`LICENSE_NOTICE.md`](LICENSE_NOTICE.md).
 
 ## Citation
 
